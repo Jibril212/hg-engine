@@ -36,3 +36,7 @@ armips/asm/trainer_ai.s - ~0x60 bytes of extra code
 
 plus all the c injection stuff.  we are not worried about that here, that is dynamically managed
 */
+
+//custom
+.include "armips/asm/custom/enable_surf_without_knowing_move.s"
+.include "armips/asm/custom/waterfall.s"

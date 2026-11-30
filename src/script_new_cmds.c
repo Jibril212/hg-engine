@@ -38,3 +38,9 @@ BOOL LONG_CALL ScrCmd_CreateRoamer(SCRIPTCONTEXT *ctx)
     return FALSE;
 }
 #endif // EXPAND_ROAMERS
+
+//#remove random calls
+u8 LONG_CALL ov02_02251FDC(void *gearPhone UNUSED, void *phoneBook UNUSED, u32 mapId UNUSED)
+{
+    return 0;
+}
