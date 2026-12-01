@@ -393,6 +393,11 @@ int UNUSED CalcBaseDamageInternal(struct BattleSystem *bw, struct BattleStruct *
             movepower *= 2;
         }
         break;
+    case MOVE_FICKLE_BEAM:
+        if (sp->moveConditionsFlags[attacker].fickleBeamBoosted) {
+            movepower *= 2;
+        }
+        break;
     case MOVE_PSYBLADE:
         if (sp->terrainOverlay.numberOfTurnsLeft > 0 && sp->terrainOverlay.type == ELECTRIC_TERRAIN) {
             movepower = 120;
@@ -745,7 +750,7 @@ int UNUSED CalcBaseDamageInternal(struct BattleSystem *bw, struct BattleStruct *
 
             // handle Tough Claws
             if ((AttackingMon.ability == ABILITY_TOUGH_CLAWS)
-                && (IsContactBeingMade(AttackingMon.ability, AttackingMon.item_held_effect, DefendingMon.item_held_effect, moveno, moveFlag))) {
+                && (IsMoveMakingContact(AttackingMon.ability, AttackingMon.item_held_effect, moveno, moveFlag))) {
                 basePowerModifier = QMul_RoundUp(basePowerModifier, UQ412__1_3);
                 continue;
             }
@@ -986,6 +991,7 @@ int UNUSED CalcBaseDamageInternal(struct BattleSystem *bw, struct BattleStruct *
     if (MoldBreakerAbilityCheckInternal(attacker, defender, AttackingMon.ability, DefendingMon.ability, moveno, movesplit, ABILITY_UNAWARE) == TRUE) {
         AttackingMon.atkstate = 0;
         AttackingMon.spatkstate = 0;
+        AttackingMon.defstate = 0; // Body Press
     }
 
 #ifdef DEBUG_DAMAGE_CALC
