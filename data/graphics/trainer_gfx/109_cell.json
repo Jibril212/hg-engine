@@ -3,6 +3,7 @@
 	"dontPadKbec":	false,
 	"extended":	true,
 	"vramTransferEnabled":	true,
+	"ucatEnabled":	false,
 	"cellCount":	1,
 	"mappingType":	1,
 	"cells":	[{
