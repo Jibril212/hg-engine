@@ -680,3 +680,5 @@ arm9 ScrCmd_CreateRoamer 02045264 1
 
 #remove random calls
 0002 ov02_02251FDC 02251FDC 1
+
+0024 BugContest_Judge 02259940
