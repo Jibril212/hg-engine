@@ -12698,7 +12698,7 @@ const TrainerData sTrainerData[] = {
     },
 
     [263] = {
-        .name = "Krys",
+        .name = "Kris",
         .data = {
             .trainerType = TRAINER_DATA_TYPE_MOVES | TRAINER_DATA_TYPE_ITEMS,
             .trainerClass = TRAINERCLASS_PKMN_TRAINER_LYRA,
@@ -12775,7 +12775,7 @@ const TrainerData sTrainerData[] = {
     },
 
     [264] = {
-        .name = "Krys",
+        .name = "Kris",
         .data = {
             .trainerType = TRAINER_DATA_TYPE_MOVES | TRAINER_DATA_TYPE_ITEMS,
             .trainerClass = TRAINERCLASS_PKMN_TRAINER_LYRA,
@@ -12852,7 +12852,7 @@ const TrainerData sTrainerData[] = {
     },
 
     [265] = {
-        .name = "Krys",
+        .name = "Kris",
         .data = {
             .trainerType = TRAINER_DATA_TYPE_MOVES | TRAINER_DATA_TYPE_ITEMS,
             .trainerClass = TRAINERCLASS_PKMN_TRAINER_LYRA,
