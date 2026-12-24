@@ -683,3 +683,7 @@ arm9 ScrCmd_CreateRoamer 02045264 1
 0002 ov02_02251FDC 02251FDC 1
 
 0024 BugContest_Judge 02259940
+
+#Streamed Audio
+arm9 PlayBGM_Hook 02005D48 1
+arm9 GF_SndHandleMoveVolume_Hook 02005408 3

@@ -1,7 +1,7 @@
 # Makefile
 
-ROMNAME = rom.nds
-BUILDROM = test.nds
+ROMNAME = hg_base.nds
+BUILDROM = musicNWAV.nds
 
 define n
 
