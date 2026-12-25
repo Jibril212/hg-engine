@@ -25,7 +25,7 @@ typedef struct {
 // //Use this array to override specific sequences that cannot be reassigned via music_tables.c or DSPRE's header editor
 static const NWAV_Override sNwavOverrides[] = {
 //     //{example_sseq, example_nwav}
-    {1008, 0},  // Title screen -> iris network
+    {1008, 3},  // Title screen -> iris network
 
 };
 
